@@ -1,5 +1,5 @@
 Port of ZX Spectrum emulator FBZX to Wii
 
-![](http://fbzx-wii.googlecode.com/files/640px-ZXSpectrum48k.jpg)
+![](https://upload.wikimedia.org/wikipedia/commons/3/33/ZXSpectrum48k.jpg)
 
-http://www.wiibrew.org/wiki/FBZX_Wii
+[FBZX Wii Home page] (http://www.wiibrew.org/wiki/FBZX_Wii)
